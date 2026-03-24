@@ -1,5 +1,1 @@
-<svg width="100" height="100" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
-<rect y="60" width="20" height="40" fill="black"/>
-<rect x="40" y="30" width="20" height="40" fill="black"/>
-<rect x="80" width="20" height="40" fill="black"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" fill="none" viewBox="0 0 100 100"><rect width="20" height="40" y="60" fill="#000"/><rect width="20" height="40" x="40" y="30" fill="#000"/><rect width="20" height="40" x="80" fill="#000"/></svg>
